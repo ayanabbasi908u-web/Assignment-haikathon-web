@@ -1,0 +1,290 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+   background-color: black;
+   width: auto;
+    cursor: pointer;
+   padding: 10px 45px;
+   justify-content: center;
+display: flex;
+   
+
+}
+.nav-links{
+  font-size: 20px;
+    color: white;
+    gap: 20px;
+  display: flex; 
+  margin: 50px;
+  gap: 170px; 
+}
+.nav-links > li:hover{
+    color: darkgray;
+}
+.Dr{
+    color: red;
+}
+
+.logo img {
+    height: 100px;
+    
+}
+.section{
+    background-color: black;
+    width: auto;
+    padding: 20px 40px;
+    height: 560px;
+
+}
+.heading{
+    color: white;
+  align-items: center;
+  display: flex;
+   font-size: 18px;
+   margin: 80px;
+
+}
+.box1{
+    display: flex;
+    margin-left: 70px ;
+    gap: 200px;
+    color: white;
+}
+.box1 img{
+    border-radius: 8px;
+    background-color: white;
+    cursor: pointer;
+   
+}
+
+.head{
+    color: white;
+    margin: 50px;
+    font-size: 24px;
+    margin-left: 400px;
+   
+    
+
+}
+.section-2{
+    background-color: grey;
+    width: auto;
+    padding: 20px 40px;
+    height: fit-content;
+}
+.heads{
+    font-size: 25px;
+    color: whitesmoke;
+ margin-left: 190px;
+ margin: 60px;
+ font-weight: bold;
+}
+.box3{
+    margin-left: 700px;
+    margin-top: -380px;
+    font-weight: bold;
+    font-size: 30px;
+}
+ img{
+    border-radius: 20px;
+    cursor: pointer;
+}
+.ww{
+    color: red;
+}
+.section-3{
+    margin: 60px ;
+    font-size: 30px;
+}
+.rew{
+  margin-left: 860px;
+  margin-top: -370px;
+}
+.section-5{
+    background-color: black;
+    width: auto;
+    height: auto;
+}
+.fre{
+    color: whitesmoke;
+    font-size: 35px;
+    font-style: italic;
+   margin-left: 480px;
+   
+}
+.main-box{
+    display: flex;
+    gap: 200px;
+    margin: 70px;
+}
+.dd{
+    color: red;
+}
+.box7{
+    color: white;
+    font-size: 14px;
+}
+.boxx{
+    display: flex;
+    gap: 210px;
+}
+.box-10{
+    display: flex;
+    gap: 200px;
+    
+}
+.box7{
+    margin: 20px;
+}
+.button{
+    margin-left: 700px;
+    margin-top: 90px;
+   
+    
+
+}
+.button button{
+    width: 200px;
+    padding: 20px;
+    background-color: aqua;
+    cursor: pointer;
+    font-size: 20px;
+    border-radius: 20px;
+}
+.end{
+    /* margin-left: 600px; */
+    color: white;
+    font-size: 30px;
+    text-align: center;
+}
+button:hover{
+    background-color: red;
+}
+.box-11{
+    background-color: gainsboro;
+    height: 1000px;
+    width: auto;
+}
+.dot{
+    font-size: 40px;
+    margin-left: 500px;
+}
+.fr{
+    color: red;
+    font-style: italic;
+}
+.picss{
+    display: flex;
+    margin: 100px;
+    gap: 120px;
+
+}
+.buton{
+    margin-left: 760px;
+    margin-top: -50px;
+}
+.buton button{
+       width: 200px;
+    padding: 20px;
+    background-color: aqua;
+    cursor: pointer;
+    font-size: 20px;
+    border-radius: 20px;
+}
+.section-6{
+    background-color: black;
+    width: auto;
+    height: 1300px;
+}
+.heat{
+    color: aliceblue;
+    margin-left: 440px;
+    font-size: 26px;
+   
+}
+.boxs{
+    padding: 10px;
+    font-size: 18px;
+    
+}
+.boxs i{
+    font-size: 30px;
+    color: red;
+    margin-left: 80px;
+}
+.boxc{
+    width: 400px;
+    height: 350px;
+    padding: 14px 20px;
+     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+     background-color: white;
+     border-radius: 16px;
+     cursor: pointer;
+     display: flex;
+}
+.boxv{
+   margin: 100px;
+    display: flex;
+    gap: 100px;
+}
+.main{
+    display: flex;
+    gap: 150px;
+   
+}
+.footer{
+    background-color: rgba(0, 0, 0, 0.341);
+    width: auto;
+    height: 800px; 
+
+}
+
+.card{
+    font-size: 24px;
+}
+.slide{
+   
+    margin-left: 690px;
+    margin-top: -480px;
+    font-size: 26px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.dlite{
+   margin-left: 1300px;
+   margin-top: -460px;
+   font-size: 30px;
+}
+
+.last{
+    background-color: black;
+    width: auto;
+    height: 50px;
+    color: white;
+    display: flex;
+    gap: 1100px;
+    font-weight: bold;
+    font-size: 24px;
+}
+.nav-links button{
+    width: 130px;
+    padding: 10px;
+    background-color: red;
+    border-radius: 20px;
+    color: white;
+    
+}
+.nav-links button:hover{
+    background-color: greenyellow;
+}
+
+
+
+
+
+  
